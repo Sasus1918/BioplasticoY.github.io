@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Desarrollo de bioplástico a base de almidón de yuca para la fabricación de bolsas ecológicas - Proyecto de Ana María Tovar Morales, Liceo Fesan 2025">
+    <title>Bioplástico de Yuca | Liceo Fesan 2025</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav__container">
+            <div class="nav__brand">
+                <div class="nav__logo"> </div>
+                <span class="nav__title">Bioplástico Yuca</span>
+            </div>
+            <ul class="nav__menu">
+                <li><a href="#inicio" class="nav__link">Inicio</a></li>
+                <li><a href="#proyecto" class="nav__link">Proyecto</a></li>
+                <li><a href="#metodologia" class="nav__link">Proceso</a></li>
+                <li><a href="#resultados" class="nav__link">Resultados</a></li>
+                <li><a href="#recursos" class="nav__link">Recursos</a></li>
+            </ul>
+            <button class="nav__toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="inicio" class="hero">
+            <div class="hero__content">
+                <div class="hero__icon"> </div>
+                <h1 class="hero__title">
+                    Bioplástico de<br>
+                    <span class="hero__highlight">Almidón de Yuca</span>
+                </h1>
+                <p class="hero__subtitle">
+                    Una alternativa sostenible y biodegradable para reducir la contaminación plástica
+                </p>
+                <button class="cta-button" onclick="scrollToSection('proyecto')">
+                    <span>Explorar proyecto</span>
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                        <path d="M8 3V13M3 8H13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </button>
+                <div class="hero__stats">
+                    <div class="stat">
+                        <span class="stat__number">84.6%</span>
+                        <span class="stat__label">Interés del público</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat__number">4kg</span>
+                        <span class="stat__label">Resistencia lograda</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat__number">100%</span>
+                        <span class="stat__label">Biodegradable</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Proyecto Overview -->
+        <section id="proyecto" class="section">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">El Proyecto</h2>
+                    <p class="section__subtitle">
+                        Desarrollando soluciones sostenibles para el futuro del planeta
+                    </p>
+                </div>
+
+                <div class="cards-grid cards-grid--two">
+                    <div class="card card--feature">
+                        <div class="card__icon"> </div>
+                        <h3 class="card__title">El Problema</h3>
+                        <p class="card__description">
+                            Millones de toneladas de plástico contaminan nuestros océanos cada año, 
+                            equivalente a descargar un camión de basura por minuto. Es fundamental 
+                            encontrar alternativas sostenibles.
+                        </p>
+                    </div>
+
+                    <div class="card card--feature">
+                        <div class="card__icon"> </div>
+                        <h3 class="card__title">La Solución</h3>
+                        <p class="card__description">
+                            Desarrollar bolsas biodegradables a base de almidón de yuca como alternativa 
+                            sostenible al plástico convencional, contribuyendo a la reducción de la 
+                            contaminación ambiental.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="objectives">
+                    <h3 class="objectives__title">Objetivos del Proyecto</h3>
+                    <div class="objectives__list">
+                        <div class="objective-item">
+                            <div class="objective-item__number">01</div>
+                            <div class="objective-item__content">
+                                <h4>Desarrollo del Prototipo</h4>
+                                <p>Crear bolsas biodegradables utilizando almidón de yuca, evaluando resistencia, flexibilidad y tiempo de descomposición</p>
+                            </div>
+                        </div>
+                        <div class="objective-item">
+                            <div class="objective-item__number">02</div>
+                            <div class="objective-item__content">
+                                <h4>Optimización del Diseño</h4>
+                                <p>Mejorar la apariencia y funcionalidad de las bolsas manteniendo su resistencia y propiedades biodegradables</p>
+                            </div>
+                        </div>
+                        <div class="objective-item">
+                            <div class="objective-item__number">03</div>
+                            <div class="objective-item__content">
+                                <h4>Validación Científica</h4>
+                                <p>Realizar pruebas de laboratorio para determinar la resistencia y características del bioplástico desarrollado</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Metodología -->
+        <section id="metodologia" class="section section--alt">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Proceso de Desarrollo</h2>
+                    <p class="section__subtitle">
+                        Metodología científica aplicada paso a paso
+                    </p>
+                </div>
+
+                <div class="materials">
+                    <h3 class="materials__title">Materiales Necesarios</h3>
+                    <div class="materials__grid">
+                        <div class="material">
+                            <div class="material__icon">🥔</div>
+                            <div class="material__amount">32g</div>
+                            <div class="material__name">Almidón de yuca</div>
+                        </div>
+                        <div class="material">
+                            <div class="material__icon">💧</div>
+                            <div class="material__amount">100ml</div>
+                            <div class="material__name">Agua</div>
+                        </div>
+                        <div class="material">
+                            <div class="material__icon">🧪</div>
+                            <div class="material__amount">5ml</div>
+                            <div class="material__name">Glicerina</div>
+                        </div>
+                        <div class="material">
+                            <div class="material__icon">🍶</div>
+                            <div class="material__amount">5ml</div>
+                            <div class="material__name">Vinagre blanco</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline">
+                    <h3 class="timeline__title">Fases Metodológicas</h3>
+                    <div class="timeline__track">
+                        <div class="timeline__item">
+                            <div class="timeline__marker">
+                                <span>1</span>
+                            </div>
+                            <div class="timeline__content">
+                                <h4>Investigación y Fundamentos</h4>
+                                <p>Profundización en el tema para adquirir comprensión fundamental que sirva de base para el desarrollo del proyecto</p>
+                            </div>
+                        </div>
+                        <div class="timeline__item">
+                            <div class="timeline__marker">
+                                <span>2</span>
+                            </div>
+                            <div class="timeline__content">
+                                <h4>Creación de Bioplástico</h4>
+                                <p>Mezclar almidón de yuca con agua, glicerina y ácido acético para crear las bolsas biodegradables</p>
+                            </div>
+                        </div>
+                        <div class="timeline__item">
+                            <div class="timeline__marker">
+                                <span>3</span>
+                            </div>
+                            <div class="timeline__content">
+                                <h4>Análisis y Conclusiones</h4>
+                                <p>Realizar análisis mediante pruebas de resistencia, biodegradabilidad y encuestas de aceptación</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resultados -->
+        <section id="resultados" class="section">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Resultados del Proyecto</h2>
+                    <p class="section__subtitle">
+                        Datos científicos y percepción pública sobre el bioplástico de yuca
+                    </p>
+                </div>
+
+                <div class="results-summary">
+                    <div class="result-card">
+                        <div class="result-card__value">~4kg</div>
+                        <div class="result-card__label">Resistencia alcanzada</div>
+                    </div>
+                    <div class="result-card">
+                        <div class="result-card__value">48h</div>
+                        <div class="result-card__label">Tiempo de secado</div>
+                    </div>
+                    <div class="result-card">
+                        <div class="result-card__value">26</div>
+                        <div class="result-card__label">Participantes encuesta</div>
+                    </div>
+                    <div class="result-card">
+                        <div class="result-card__value">100%</div>
+                        <div class="result-card__label">Biodegradable</div>
+                    </div>
+                </div>
+
+                <div class="charts-section">
+                    <h3 class="charts__title">Análisis de Encuestas</h3>
+                    <div class="charts-grid">
+                        <div class="chart-card">
+                            <h4 class="chart-card__title">Frecuencia de uso bolsas plásticas</h4>
+                            <div class="chart-container" style="position: relative; height: 250px;">
+                                <canvas id="chart1"></canvas>
+                            </div>
+                        </div>
+                        <div class="chart-card">
+                            <h4 class="chart-card__title">Conciencia del impacto ambiental</h4>
+                            <div class="chart-container" style="position: relative; height: 250px;">
+                                <canvas id="chart2"></canvas>
+                            </div>
+                        </div>
+                        <div class="chart-card">
+                            <h4 class="chart-card__title">Familiaridad con biodegradables</h4>
+                            <div class="chart-container" style="position: relative; height: 250px;">
+                                <canvas id="chart3"></canvas>
+                            </div>
+                        </div>
+                        <div class="chart-card">
+                            <h4 class="chart-card__title">Interés por bolsas de yuca</h4>
+                            <div class="chart-container" style="position: relative; height: 250px;">
+                                <canvas id="chart5"></canvas>
+                            </div>
+                        </div>
+                        <div class="chart-card">
+                            <h4 class="chart-card__title">Disposición a pagar más</h4>
+                            <div class="chart-container" style="position: relative; height: 250px;">
+                                <canvas id="chart7"></canvas>
+                            </div>
+                        </div>
+                        <div class="chart-card">
+                            <h4 class="chart-card__title">Opinión sobre almidón de yuca</h4>
+                            <div class="chart-container" style="position: relative; height: 250px;">
+                                <canvas id="chart9"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="conclusions">
+                    <h3 class="conclusions__title">Conclusiones Principales</h3>
+                    <div class="conclusions__list">
+                        <div class="conclusion-item">
+                            <div class="conclusion-item__icon">✅</div>
+                            <p>Gran parte de la población está consciente de los problemas ambientales causados por las bolsas plásticas</p>
+                        </div>
+                        <div class="conclusion-item">
+                            <div class="conclusion-item__icon">🎯</div>
+                            <p>Existe apertura hacia la adopción de materiales biodegradables si se garantiza funcionalidad</p>
+                        </div>
+                        <div class="conclusion-item">
+                            <div class="conclusion-item__icon">💡</div>
+                            <p>Oportunidad para emprender y educar sobre sostenibilidad ambiental</p>
+                        </div>
+                        <div class="conclusion-item">
+                            <div class="conclusion-item__icon">🔬</div>
+                            <p>El proyecto demostró viabilidad técnica del bioplástico de yuca</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Recursos y Tutoriales -->
+        <section id="recursos" class="section section--alt">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Recursos y Tutoriales</h2>
+                    <p class="section__subtitle">
+                        Aprende a crear tus propias soluciones sostenibles
+                    </p>
+                </div>
+
+                <div class="resources-tabs">
+                    <div class="tabs">
+                        <button class="tab tab--active" data-tab="bioplasticos">Bioplásticos</button>
+                        <button class="tab" data-tab="bolsas">Bolsas Ecológicas</button>
+                        <button class="tab" data-tab="cientificos">Recursos Científicos</button>
+                    </div>
+
+                    <div class="tab-content tab-content--active" data-content="bioplasticos">
+                        <div class="resource-links">
+                            <a href="https://www.ecologiaverde.com/como-hacer-plastico-biodegradable-con-maicena-1535.html" target="_blank" class="resource-link">
+                                <div class="resource-link__icon">📖</div>
+                                <div class="resource-link__content">
+                                    <h4>Tutorial bioplástico con maicena</h4>
+                                    <p>Guía básica para crear bioplástico casero</p>
+                                </div>
+                                <div class="resource-link__arrow">→</div>
+                            </a>
+                            <a href="https://www.youtube.com/watch?v=3H-iaPB24b4" target="_blank" class="resource-link">
+                                <div class="resource-link__icon">🎥</div>
+                                <div class="resource-link__content">
+                                    <h4>Receta bioplástico casero con almidón</h4>
+                                    <p>Video paso a paso</p>
+                                </div>
+                                <div class="resource-link__arrow">→</div>
+                            </a>
+                            <a href="https://www.youtube.com/watch?v=nqgm2eqSfaI" target="_blank" class="resource-link">
+                                <div class="resource-link__icon">🎬</div>
+                                <div class="resource-link__content">
+                                    <h4>Bioplástico con almidón de maíz</h4>
+                                    <p>Proceso completo detallado</p>
+                                </div>
+                                <div class="resource-link__arrow">→</div>
+                            </a>
+                            <a href="https://jugaryasombrarse.es/juegos-actividades-diy-y-varios/bioplastico-de-gelatina-ideas-y-receta-para-hacer-con-ninos/" target="_blank" class="resource-link">
+                                <div class="resource-link__icon">👶</div>
+                                <div class="resource-link__content">
+                                    <h4>Bioplástico de gelatina para niños</h4>
+                                    <p>Actividad educativa</p>
+                                </div>
+                                <div class="resource-link__arrow">→</div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" data-content="bolsas">
+                        <div class="resource-links">
+                            <a href="https://www.hagaloustedmismo.cl/proyectos/como-hacer-bolsas-ecologicas.html" target="_blank" class="resource-link">
+                                <div class="resource-link__icon">✂️</div>
+                                <div class="resource-link__content">
+                                    <h4>Bolsas ecológicas de tela</h4>
+                                    <p>Alternativa permanente</p>
+                                </div>
+                                <div class="resource-link__arrow">→</div>
+                            </a>
+                            <a href="https://arletex.mx/blog/como-hacer-bolsas-de-tela" target="_blank" class="resource-link">
+                                <div class="resource-link__icon">🧵</div>
+                                <div class="resource-link__content">
+                                    <h4>Bolsa ecológica fácil y rápida</h4>
+                                    <p>Método simplificado</p>
+                                </div>
+                                <div class="resource-link__arrow">→</div>
+                            </a>
+                            <a href="https://www.youtube.com/watch?v=lEl32iCVVEw" target="_blank" class="resource-link">
+                                <div class="resource-link__icon">🎥</div>
+                                <div class="resource-link__content">
+                                    <h4>DIY bolsa sin moldes</h4>
+                                    <p>Técnica libre</p>
+                                </div>
+                                <div class="resource-link__arrow">→</div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" data-content="cientificos">
+                        <div class="resource-links">
+                            <a href="https://repositorio.continental.edu.pe/bitstream/20.500.12394/12438/2/IV_FIN_108_TI_Paredes_Vega_2020.pdf" target="_blank" class="resource-link">
+                                <div class="resource-link__icon">📄</div>
+                                <div class="resource-link__content">
+                                    <h4>Propuesta almidón de yuca</h4>
+                                    <p>Tesis académica</p>
+                                </div>
+                                <div class="resource-link__arrow">→</div>
+                            </a>
+                            <a href="https://plasticbag.es/el-proceso-de-fabricacion-de-bolsas-compostables-un-enfoque-sostenible/" target="_blank" class="resource-link">
+                                <div class="resource-link__icon">🏭</div>
+                                <div class="resource-link__content">
+                                    <h4>Fabricación bolsas compostables</h4>
+                                    <p>Enfoque industrial</p>
+                                </div>
+                                <div class="resource-link__arrow">→</div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team -->
+        <section class="section">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Equipo de Investigación</h2>
+                    <p class="section__subtitle">
+                        Liceo Fesan 2025 - Énfasis en Ciencias Básicas
+                    </p>
+                </div>
+
+                <div class="team">
+                    <div class="researcher">
+                        <div class="researcher__avatar">AM</div>
+                        <div class="researcher__info">
+                            <h3 class="researcher__name">Ana María Tovar Morales</h3>
+                            <p class="researcher__role">Investigadora Principal</p>
+                            <p class="researcher__details">Estudiante de Énfasis en Ciencias Básicas</p>
+                            <button class="btn-contact" onclick="window.open('mailto:contacto@liceofesan.edu.co', '_blank')">
+                                Contacto directo
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="advisors">
+                        <h3 class="advisors__title">Equipo de Tutores</h3>
+                        <div class="advisors__grid">
+                            <div class="advisor">
+                                <h4 class="advisor__name">Ángela Cárdenas Figueroa</h4>
+                                <p class="advisor__role">Directora</p>
+                            </div>
+                            <div class="advisor">
+                                <h4 class="advisor__name">Luis Alexander Torres Martinez</h4>
+                                <p class="advisor__role">Tutor </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__content">
+            <div class="footer__main">
+                <p class="footer__credit">Proyecto de grado – Liceo Fesan 2025</p>
+                <p class="footer__quote">"Para ver claro, basta con cambiar la dirección de la mirada."</p>
+            </div>
+            <div class="footer__legal">
+                <p>En línea con la Ley 1819 de 2016 y las regulaciones ambientales colombianas</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
